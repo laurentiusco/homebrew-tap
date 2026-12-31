@@ -1,10 +1,10 @@
 cask "redroom" do
-  version "1.4.0"
-  sha256 "62ae9c5a7d3a694294316c10e5dac5df38ce626c35b803396250f59b7db49d3c"
+  version "1.5.0"
+  sha256 "1856850aee693d2f0e88627389541eabcb7a394aab293849e5d4a1508abb2c24"
 
   url "https://github.com/laurentiusco/redroom/releases/download/v#{version}/Redroom-#{version}-macos-arm64.zip"
   name "Redroom"
-  desc "Keyboard-driven native photo and video viewer"
+  desc "Native photo, video, and audio viewer written in Blood"
   homepage "https://github.com/laurentiusco/redroom"
 
   livecheck do
@@ -18,6 +18,7 @@ cask "redroom" do
   app "Redroom.app"
 
   zap trash: [
+    "~/Library/Caches/app.redroom.viewer",
     "~/Library/Preferences/app.redroom.viewer.plist",
     "~/Library/Saved Application State/app.redroom.viewer.savedState",
   ]
