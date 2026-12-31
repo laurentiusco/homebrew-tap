@@ -4,16 +4,16 @@ Install native macOS apps from [Laurentius Co](https://github.com/laurentiusco) 
 
 ## Apps
 
-### Loupe
+### Redroom
 
-A 660 KB native macOS photo and video viewer written in Blood. Signed and Apple notarized (macOS 15+, Apple silicon).
+A 664 KB native macOS photo and video viewer written in Blood. Signed and Apple notarized (macOS 15+, Apple silicon).
 
 ```bash
-brew install --cask laurentiusco/tap/loupe
+brew install --cask laurentiusco/tap/redroom
 ```
 
 Upgrade later with:
 
 ```bash
-brew upgrade --cask loupe
+brew upgrade --cask redroom
 ```
