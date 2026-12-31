@@ -6,7 +6,7 @@ Install native macOS apps from [Laurentius Co](https://github.com/laurentiusco) 
 
 ### Loupe
 
-A 456 KB native macOS photo viewer written in Blood. Signed and Apple notarized (macOS 15+, Apple silicon).
+A 660 KB native macOS photo and video viewer written in Blood. Signed and Apple notarized (macOS 15+, Apple silicon).
 
 ```bash
 brew install --cask laurentiusco/tap/loupe

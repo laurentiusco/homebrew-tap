@@ -1,6 +1,6 @@
 cask "loupe" do
-  version "1.2.0"
-  sha256 "7ad2d40530cc75b5a461e1928623f0b943d89658ab324f53a4136bc25abaa85b"
+  version "1.3.0"
+  sha256 "04921d41afa1928efc98aa25b1ef726479341eedf10dc557b50fccf5a869a228"
 
   url "https://github.com/laurentiusco/loupe/releases/download/v#{version}/Loupe-#{version}-macos-arm64.zip"
   name "Loupe"
