@@ -6,7 +6,7 @@ Install native macOS apps from [Laurentius Co](https://github.com/laurentiusco) 
 
 ### Redroom
 
-A 708 KB native macOS photo, video, and audio viewer written in Blood. Signed and Apple notarized (macOS 15+, Apple silicon).
+A 724 KB native macOS photo, video, and audio viewer written in Blood. Signed and Apple notarized (macOS 15+, Apple silicon).
 
 ```bash
 brew install --cask laurentiusco/tap/redroom

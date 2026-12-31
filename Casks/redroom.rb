@@ -1,6 +1,6 @@
 cask "redroom" do
-  version "1.10.0"
-  sha256 "851f7fe808381fa0151c37c1c42042c2e5d71362d51158068a0015139500968e"
+  version "1.10.1"
+  sha256 "43d4853a9980eec3f9442f371eafb9509e83c885b8c741c34c3d76ca3f433def"
 
   url "https://github.com/laurentiusco/redroom/releases/download/v#{version}/Redroom-#{version}-macos-arm64.zip"
   name "Redroom"
