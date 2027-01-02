@@ -1,6 +1,6 @@
 cask "redroom" do
-  version "1.13.0"
-  sha256 "8f790681134248a70400ab28e6afc2a4727f72dfc502a8c1febd4186a20f7528"
+  version "1.14.0"
+  sha256 "042a39b029e7c0f9c39652fde9e65e1fea2c87c5a0630aa05d4729606f3cacde"
 
   url "https://github.com/laurentiusco/redroom/releases/download/v#{version}/Redroom-#{version}-macos-arm64.zip"
   name "Redroom"
@@ -12,6 +12,7 @@ cask "redroom" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
